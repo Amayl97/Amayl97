@@ -1,7 +1,7 @@
 <img width="736" height="412" alt="itspxly_a_database_of_companies_in_an_anime_futuristic_style" src="https://github.com/user-attachments/assets/0296a4b1-094c-43ef-a193-60a9d1d440da" />
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Amayl</h1>
 
-<img src="![Uploading itspxly_a_database_of_companies_in_an_anime_futuristic_style.jpg…]()
+<img src="Uploading itspxly_a_database_of_companies_in_an_anime_futuristic_style.jpg
 " alt="Banner" height="100%" />
 
 ## 📌 About Me
