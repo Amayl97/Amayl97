@@ -70,7 +70,8 @@
   <img
     src="https://github.com/user-attachments/assets/817acd3f-a6fd-4cbf-8c5b-57fe09ff2c6b"
     alt="Portfolio"
-    width="40" height="40"
+    width="40" height="40" 
+    style="margin: 0 8px;"
   />
 </a>
 
