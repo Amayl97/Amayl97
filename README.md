@@ -1,8 +1,7 @@
-<img width="736" height="412" alt="itspxly_a_database_of_companies_in_an_anime_futuristic_style" src="https://github.com/user-attachments/assets/0296a4b1-094c-43ef-a193-60a9d1d440da" />
+
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Amayl</h1>
 
-<img src="Uploading itspxly_a_database_of_companies_in_an_anime_futuristic_style.jpg
-" alt="Banner" height="100%" />
+<img width="736" height="412" alt="itspxly_a_database_of_companies_in_an_anime_futuristic_style" src="https://github.com/user-attachments/assets/0296a4b1-094c-43ef-a193-60a9d1d440da" />
 
 ## 📌 About Me
 - 💡 Hi, I’m Amayl Tariq.<br>💻 I’m an IT student aspiring to become a Software Engineer.<br>📌 I’m currently working on my final-year project, an AI-based Scholarship Consultant.<br>🌸 I love building fun, cute, and quirky web apps.<br>✨ I’m the director of ItsTechTea, an online tech workshop for women in tech.<br>👩‍💻 I’m always open to collaboration and enjoy working with people.
