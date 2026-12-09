@@ -65,8 +65,8 @@
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/>
   </a>
   <a href="https://amaylportfolio.vercel.app" target="_blank">
-    <img src="https://github.com/user-attachments/assets/817acd3f-a6fd-4cbf-8c5b-57fe09ff2c6b" alt="Portfolio" width="40" height="40" style="margin: 0 8px;"/>
-  </a>
+  <img src="https://github.com/user-attachments/assets/817acd3f-a6fd-4cbf-8c5b-57fe09ff2c6b" alt="Portfolio" width="40" height="40" style="margin: 0 8px; border-radius: 50%; object-fit: cover;"/>
+</a>
   <a href="mailto:codeamayl97@gmail.com">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;"/>
   </a>
