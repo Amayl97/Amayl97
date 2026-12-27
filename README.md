@@ -1,5 +1,6 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Amayl</h1>
 
+
 ## 📌 About Me
 - 💡 <em><em>Hi, I’m Amayl Tariq.<br>💻 I’m an IT student aspiring to become a Software Engineer.<br>📌 I’m currently working on my final-year project, an AI-based Scholarship Consultant.<br>🌸 I love building fun, cute, and quirky web apps.<br>✨ I’m the director of ItsTechTea, an online tech workshop for women in tech.<br>👩‍💻 I’m always open to collaboration and enjoy working with people.
 </em></em>
